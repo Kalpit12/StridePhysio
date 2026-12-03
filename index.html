@@ -316,7 +316,12 @@ footer{background:var(--dark);color:#BFB39C;padding:56px max(5vw,18px) 32px;font
 footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:32px}
 footer img{height:150px;width:150px;border-radius:50%}footer b{display:block;font:600 26px Cinzel,serif;letter-spacing:.14em;color:#D6B06A;margin-top:8px}
 footer h4{color:var(--onDark);font-size:14px;margin:0 0 12px}footer a{display:block;text-decoration:none;padding:4px 0}footer a:hover{color:#D6B06A}
-footer .bt{border-top:1px solid #3A3226;margin-top:40px;padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+footer .ct{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+footer .ct a{display:flex;align-items:flex-start;gap:12px;padding:0;line-height:1.45}
+footer .ci{width:34px;height:34px;flex:none;border-radius:50%;border:1px solid #3A3226;display:grid;place-items:center;color:#D6B06A;margin-top:-6px;transition:background .25s,border-color .25s,color .25s}
+footer .ci svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+footer .ct a:hover .ci{background:#D6B06A;border-color:#D6B06A;color:#1A1712}
+footer .bt{border-top:1px solid #3A3226;margin-top:40px;padding-top:20px;padding-right:84px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 @media(max-width:700px){footer .wrap{grid-template-columns:1fr}}
 .fab{position:fixed;right:20px;bottom:20px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.4);transition:transform .25s}
 .fab:hover{transform:scale(1.08)}.fab svg{width:30px;height:30px}
@@ -325,7 +330,11 @@ footer .bt{border-top:1px solid #3A3226;margin-top:40px;padding-top:20px;display
 <footer><div class="wrap">
 <div><img src="assets/logo.png" alt="Stride Physiotherapy logo"></div>
 <div><h4>Explore</h4><a href="#services">Services</a><a href="#bodymap">Where it hurts</a><a href="#team">Our team</a><a href="#visit">Book a visit</a></div>
-<div><h4>Visit</h4><p>Hookwood Square, Brookside Grove, Nairobi</p><a href="tel:+254741254477">+254 741 254477</a><a href="https://www.instagram.com/stridephysio.ke/" target="_blank" rel="noopener">Instagram ↗</a></div>
+<div><h4>Visit</h4><ul class="ct">
+<li><a href="https://www.google.com/maps/search/?api=1&amp;query=Hookwood+Square+Brookside+Grove+Nairobi" target="_blank" rel="noopener"><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.6"/></svg></span><span>Hookwood Square, Brookside Grove, Nairobi</span></a></li>
+<li><a href="tel:+254741254477"><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5h3.2l1.6 4.3-2.2 1.5a11.5 11.5 0 0 0 7.1 7.1l1.5-2.2 4.3 1.6V19a2 2 0 0 1-2.2 2A17 17 0 0 1 3 5.7 2 2 0 0 1 5 3.5z"/></svg></span><span>+254 741 254477</span></a></li>
+<li><a href="https://www.instagram.com/stridephysio.ke/" target="_blank" rel="noopener"><span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></span><span>@stridephysio.ke</span></a></li>
+</ul></div>
 </div><div class="wrap bt" style="display:flex"><span>© 2026 Stride Physiotherapy. All rights reserved.</span><span>Mon–Fri 8:30–5:30 · Sat 9:00–1:00</span></div></footer>
 <a class="fab wa-link" data-msg="Hi Stride, I'd like to book a physiotherapy session." href="#" aria-label="Chat with Stride on WhatsApp"><svg><use href="#wa"/></svg></a>
 
